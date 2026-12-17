@@ -1,0 +1,6 @@
+{
+  "name": "Ashcrown",
+  "description": "A single-player dark-fantasy digital trading card game played against a tactical AI opponent with Taunt, Charge, Battlecry, Deathrattle, and Fatigue mechanics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
